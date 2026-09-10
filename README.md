@@ -189,7 +189,4 @@ Based on the analysis:
 
 
 
-```bash
-
-git clone https://github.com/Hermes-04/sales-data-analysis.git
 
